@@ -1,0 +1,38 @@
+# JARVIS AI Agent Configuration
+
+agent:
+  name: "JARVIS"
+  version: "1.0.0"
+  description: "Intelligent Personal Assistant and Voice Operating System"
+  voice_enabled: true
+  learning_enabled: true
+
+api:
+  provider: "openai"
+  model: "gpt-4"
+  temperature: 0.7
+  max_tokens: 2000
+
+memory:
+  type: "persistent"
+  max_history: 100
+  storage_path: "./data/memory"
+
+modules:
+  enabled:
+    - "nlp"
+    - "task_manager"
+    - "voice"
+    - "system_control"
+    - "knowledge_base"
+    - "scheduling"
+    - "learning"
+
+voice:
+  engine: "pyttsx3"
+  rate: 150
+  volume: 0.9
+
+system:
+  timezone: "UTC"
+  auto_update: true
